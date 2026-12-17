@@ -1,0 +1,17 @@
+# Coding Data from a Study Session {#coding-data}
+
+Every study session that someone runs also needs to be coded. This means that someone goes through the session video and enters the data into a spreadsheet containing all the data for a study.
+
+## How to code a session
+
+1. From the study folder in the lab files, find and open the participant info sheet, coded data sheet, and session video.
+2. In the participant info sheet, check what order stimuli was run.
+3. In the coded data sheet, copy the **whole template** for the matching order (this will usually be 15-20 lines). Paste the template into the sheet with all the other data.
+4. Use the data in the participant info sheet to fill in the blank columns on the left side of the template. **For these columns, every line should contain the exact same information.**
+5. Watch the session video, and fill in the participant's responses in the Response column on the right side of the template.
+    1. If the participant said anything extra (such as a justification), enter it in the Kid\_comments column.
+    2. If anything atypical happened in the trial (such as parent inference), note that in the Coder\_notes column.
+    3. If you think a trial may need to be excluded, let the project leads know and put a 1 in the Exclude column for that row.
+    4. If you think the whole session may need to be excluded, let the project leads know. If they agree, put a 1 in the Exclude column in **every row for that participant.**
+6. While coding, compare what you see in the video to the study design details in the middle columns of the template. Make sure they match!
+7. After you finish, go back to the participant info sheet and note that you finished coding in the appropriate column.

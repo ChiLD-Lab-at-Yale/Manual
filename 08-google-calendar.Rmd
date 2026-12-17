@@ -1,0 +1,45 @@
+# Google Calendar {#google-calendar}
+
+*For posting testing availability*
+
+We schedule online and in-lab study sessions using YouCanBookMe, which shows parents a calendar of available times to choose from. For this to work, **all testers for a study must post their availability on the corresponding Google calendar.**
+
+## Calendar Overview
+
+Once you're ready to run study sessions solo, ask the lab manager to add you to the availability calendar if you don't already have access to it. When you add it, you should see something like this:
+
+![](images/calendar-overview.png)
+
+The color will vary based on your calendar settings, but generally speaking, each event corresponds to someone's posted testing availability. For example, in the image above, we can see Magdalena is available Monday-Wednesday from 9am to 6pm, and Thursday from 9am to noon.
+
+**This does not mean that Magdalena is running sessions with parents that whole time.** It simply shows that she would be able to. What this means for testers: **post as many hours as you could be available!** You'll almost never be running sessions during all of your posted hours, and the more times are shown as available to parents, the more likely they are to sign up.
+
+## Posting your availability
+
+To post your own testing availability on the calendar:
+
+1. Make a calendar event spanning the whole block of time you're free.
+2. Click "More options"
+
+    ![](images/calendar-more-options.png)
+
+3. Enter the event name **using the following format:** \[NAME] - \[STUDY KEYWORD]. The lab manager will give you the keyword for the study. Make sure you enter it exactly, as changes in spelling, capitalization, or punctuation will stop the time from appearing on the booking page.
+
+    ![](images/calendar-event-name.png)
+
+4. Double check that you've created the event on the correct calendar, and change the availability from "Busy" to "Free".
+
+    ![](images/calendar-busy-to-free.png)
+
+5. Click "Save".
+
+    ![](images/calendar-save.png)
+
+6. Repeat for all blocks of testing availability.
+
+### Notes
+
+1. To make things easier, you can create repeating events if you know you'll be free at regular times.
+2. Make sure your testing availability is posted and updated through **two weeks in the future**.
+3. **If your schedule changes, change your availability on the calendar!** Parents can still see those open slots and if someone signs up, you will be responsible for running the session or finding someone to cover for you.
+4. If you're testing for multiple studies, this process **must** be repeated on each individual study calendar.

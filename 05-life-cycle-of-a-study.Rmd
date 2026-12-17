@@ -1,0 +1,48 @@
+# (PART) How to Run a Study {-}
+
+# The Life Cycle of a Study {#life-cycle-of-a-study}
+
+## Conceptualization
+
+This is where every study starts! The initial question may come from a PI, graduate student, or postdoc. Through discussions and meetings with other lab members, the idea gets refined into a potential study. The products of this stage are the **question** and the **hypothesis.**
+
+## Experiment Design
+
+Once the idea is solidified, we turn to experiment design. This stage involves more meetings to decide the age range of interest, task, and sample size of the study. We'll also decide the conditions, items, whether the study is within- or between-subjects, and [our preferred format](#study-formats).
+
+A good resource to refer to for questions about experiment design is [Experimentology](https://experimentology.io/).
+
+## Stimuli Creation
+
+We put extra work into making our studies fun and game-like because we want children to be engaged. This usually involves the use of puppets (if in-person) or characters on a screen (if online), or stories within each study. When stimuli creation is done, we should have a fully usable set of **slides** and a **script** to be used during sessions.
+
+The lab manager will also set the infrastructure for data collection (such as the online calendar and booking page) in this phase.
+
+## Piloting
+
+This is the "testing" phase, where we run the study with a few kids. The data we collect here is not included in the final sample. The goal of piloting is to make sure that the items and task are not too difficult for participants. We also take a preliminary look at response patterns to see if our data is answering the question we want it to (we don't change our hypothesis based on piloting, though!)
+
+In an ideal world, piloting goes great and we move forward to the next stages. However, there's always a chance that we need to revise our original design or stimuli. If this happens, we'll adjust the design and pilot again.
+
+## Preregistration
+
+Once we have a design we're happy with **and before starting data collection**, we submit a preregistration on the [OSF website](https://osf.io/dashboard). A preregistration is a document detailing the purpose of our study, our hypotheses, experiment design, planned sample size, and analysis plans. There are many ways to write a preregistration, but we usually use the [AsPredicted template](https://osf.io/m3spx/files/byu28) as it's the simplest.
+
+When submitting the preregistration, select the embargo option for submission. This makes the registration private until whatever date you specify. An embargoed preregistration can be made public at any point, so a good rule of thumb is to give yourself more time than you think you'll need.
+
+## Full Sample Data Collection (+ coding!)
+
+Once the preregistration is written, submitted, and accepted, we can begin collecting data! This is the most time- and labor-intensive step, since we work with each (child) participant one-on-one. For more details on running a study session, see [this page](#running-a-zoom-session).
+
+After the session with each participant, we have to code their data. For us, **coding** is when a lab member watches the recorded session video and compiles their responses in a spreadsheet. This step allows us to aggregate everyone's data and import it into R in the next step, data analysis. For more details on coding a study session, see [this page](#coding-data).
+
+## Data Analysis and Visualization
+
+After we've finished collecting and coding, the next step is to run statistical analyses and plot the data to make our results easier to interpret. We do our data analysis and visualization in R. Some helpful online resources with more details are:
+
+* [R for Linguists, by Eleanor Chodroff](https://eleanorchodroff.com/r-for-linguists/index.html) - an introduction to coding in R
+* [Quantitative Methods for for Linguistic Data, by Morgan Sonderegger, Michael Wagner, Francisco Torreira](https://people.linguistics.mcgill.ca/~morgan/qmld-book/) - an in-depth book about statistical modeling
+
+## Writing and Dissemination
+
+Finally, we share the results of our research through conference presentations, proceedings papers, and journal papers. Majority of the time, the first experiment of a study is not the last, so the whole cycle starts over!

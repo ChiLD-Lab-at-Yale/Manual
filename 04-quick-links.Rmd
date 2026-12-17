@@ -1,0 +1,11 @@
+# Quick Links {#quick-links}
+
+* **Lab website:** <https://childlanguage.yale.edu/>
+* **Consent form for parents:** <https://redcap.link/YaleChiLDLab-Consent>
+* **Slack\***: [yalechildlab.slack.com](https://yalechildlab.slack.com)
+* **Lab files\*:** <https://yaleedu.sharepoint.com/sites/YaleChiLDLab/Shared%20Documents/Forms/AllItems.aspx>
+* **REDCap with child info\*:** <https://redcap.med.yale.edu/redcap_v16.0.39/index.php?pid=2984>
+* **REDCap with filled consent forms\*:** <https://redcap.med.yale.edu/redcap_v16.0.39/index.php?pid=2946>
+* **CITI Training\*:** <https://research-support.yale.edu/research-compliance-regulatory-affairs/human-research-protection-program/training-education/human>
+
+\*These websites require that you log in and/or be given access by the lab manager.

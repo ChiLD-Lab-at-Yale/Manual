@@ -1,0 +1,26 @@
+---
+title: "ChiLD Lab Manual"
+author: "Child Language Development Lab, Yale University"
+date: "Last built `r format(Sys.Date(), '%B %d, %Y')`"
+site: bookdown::bookdown_site
+documentclass: book
+description: "Lab manual for the Child Language Development Lab (ChiLD Lab) at Yale University: roles, lab policies, and how we run studies."
+link-citations: no
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+# Fetch the manual's images from GitBook the first time the book is built.
+source("R/download-images.R")
+# GitHub Pages: tell GitHub to serve docs/ as-is (no Jekyll processing).
+dir.create("docs", showWarnings = FALSE)
+invisible(file.create("docs/.nojekyll"))
+```
+
+# Welcome! {-}
+
+The Child Language Development Lab (or ChiLD Lab, for short) at Yale University studies the process through which children come to acquire their first language. Language is an an incredibly complicated system that most children master with ease, especially when compared to adults learning a new language. Our interests lie in the underlying mechanisms that allow this to happen. The lab is directed by [Dr. Athulya Aravind](https://athulyaaravind.github.io/about.html), and [our website](https://childlanguage.yale.edu/) contains a more detailed, up-to-date list of our current projects and people. We're glad you're here!
+
+This website serves as our lab manual, and documents the ins-and-outs of our daily operations.
+
+![](images/lab-photo.png)

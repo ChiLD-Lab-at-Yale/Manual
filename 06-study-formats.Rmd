@@ -1,0 +1,19 @@
+# Study Formats {#study-formats}
+
+We have two kinds of studies: in-person studies and online studies.
+
+## In-person
+
+In-person studies, as the name suggests, are studies in which we interact with children in real-life settings, such as in the lab or in preschools.
+
+This format works well with very young children (for us, 2-3), or tasks such as elicited production or repetition, where precision is crucial. One downside of this format is that in-person data collection takes more resources from the lab than online. In-lab participants are paid more than online participants, and recruiting preschools/childcare centers is labor-intensive.
+
+## Online (Synchronous)
+
+Online studies take place over Zoom. Parents can sign up for a session using one of our booking links, and then participate from the comfort of their own home.
+
+This format works well with older children (at least 4), or in tasks involving binary choice. Zoom is convenient and only requires one lab member for a session, but we have no control over a child's environment. These sessions can also be run outside work hours (i.e., in the evenings or on weekends)
+
+## Online (Asynchronous)
+
+As of the time of writing this (August 2026), we've never done an asynchronous online child study. However, it's worth mentioning that we almost always run an adult control group in every study. The adults controls are done asynchronously on platforms such as Prolific. Participants can do these studies on their own time, so we never interact with them one-on-one.

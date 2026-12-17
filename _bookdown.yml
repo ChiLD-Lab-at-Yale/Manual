@@ -1,0 +1,18 @@
+book_filename: "childlab-manual"
+output_dir: "docs"
+delete_merged_file: true
+new_session: false
+rmd_files:
+  - index.Rmd
+  - 01-roles-and-responsibilities.Rmd
+  - 02-lab-laws.Rmd
+  - 03-use-of-lab-funds.Rmd
+  - 04-quick-links.Rmd
+  - 05-life-cycle-of-a-study.Rmd
+  - 06-study-formats.Rmd
+  - 07-documents-and-organization.Rmd
+  - 08-google-calendar.Rmd
+  - 09-running-a-zoom-session.Rmd
+  - 10-coding-data.Rmd
+  - 11-contacting-childcare-centers.Rmd
+  - 12-tabling-at-in-person-events.Rmd

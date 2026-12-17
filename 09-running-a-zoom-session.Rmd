@@ -1,0 +1,53 @@
+# Running a Zoom Session {#running-a-zoom-session}
+
+Make sure to start this process at least 10 minutes before the call so you're ready at the session time! For example, if the calendar says the session is at 1:00pm, you should start setting up at 12:50 and be in the Zoom call by 12:55. **If you have any problems at any point in this process, tell the lab manager!**
+
+## Before joining the Zoom meeting
+
+1. Open the lab Google Calendar.
+2. Find the event corresponding to the session you're about to run.
+3. Using the email/Demographic ID in the calendar event, find the survey the parent filled out in the REDCap Project titled "ChiLD Lab Pre-session Survey"
+    1. Make a mental note of the parent's name, child's name, and child's date of birth. Do not actually write this down anywhere permanent.
+4. In the calendar event, check that there's an ID listed for the consent form and if they consented to recording. **If this is blank, notify the lab manager/project lead immediately!**
+    1. If you don't get a response in time, you'll need to ask the parent to fill out the consent form again at the beginning of the call: <https://redcap.link/YaleChiLDLab-Consent>.
+5. From the study's folder in the lab files, find and open the participant info sheet.
+6. Use the participant info sheet to determine the ID and order for the participant you're about to run.
+    1. The IDs are sequential, so if the last participant was S17, this subject ID is S18.
+    2. To determine what order you need to run, check the table to the side. We always want to run the same number of participants on each order, so if orders 1, 2, and 4 have five participants but order 3 only has two, you should run order 3. If they're all the same, start at the top of the list.
+7. Find and open the Powerpoint for the order you're running. **Make sure the Powerpoint is downloaded! Do not open it in your browser.**
+8. Make sure you have a printed script/response sheets for the order you're running. You can pick up blank copies at the lab, or print them yourself.
+9. Join the Zoom meeting from the link in the calendar event. **RAs should use the lab account (project leads can join from their own account)**. If you do not have the login info for the lab account, talk to the lab manager.
+
+## In the Zoom meeting
+
+### If the parent does not join the call by 10 minutes after the scheduled time
+
+1. Leave the Zoom call.
+2. Send the parent the no-show/reschedule email from your Yale email. (Template email TBA)
+3. Notify the lab manager/project lead that the participant was a no-show.
+4. In the calendar event, change the title to include the word NOSHOW. For example if the title had previously been "Premi - Fractions Session", change it to "NOSHOW - Fractions Session".
+
+### When the parent joins
+
+1. Before letting the parent into the call, double check that you have the slides, script, and consent form link ready.
+2. Let them in, and wait for their audio/video to be set up.
+3. Once you can see them, introduce yourself to both the parent and child.
+4. Ask the parent to confirm their name, their child's name, and their child's date of birth.
+5. Double check that they were okay with recording (assuming they said yes in the calendar event. If they said no, skip this.)
+    1. If they say yes, rename them to their ID, and then **record to cloud (not to computer!)**
+    2. If they say no, continue without renaming them or starting the recording.
+6. Screen share the study slides.
+7. Go through the Zoom set-up slides with the parent (they have instructions on them).
+8. Run the study! This is different for each project, so talk to the project leads for specific instructions.
+
+### Ending the Zoom call after the study
+
+1. Ask the parent and child if they have any questions.
+2. Thank them for their time!
+3. Tell them that we'll send them the gift card and certificate to their email within a week.
+
+## After the Zoom call
+
+1. Scan your script/response sheet using your phone, and upload the PDF to the Data folder of the study you just ran.
+2. Fill out a new row of the participant info sheet. [Check this page for more details on each column.](#participant-info-sheet)
+3. Notify the lab manager/project lead that you finished the session, with any notes of how it went.

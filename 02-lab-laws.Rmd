@@ -1,0 +1,25 @@
+# Lab Laws {#lab-laws}
+
+1. **Check Slack everyday.**
+
+    With so many projects and people, it's crucial that we stay organized, and the way we do that is with Slack. Once you're given access to the lab Slack, be sure to check your notification settings and change them to notify you all the time (unless you're on vacation or taking a sick day). This is especially important if you're running a session after hours or on weekends, since the lab manager may need to message you in case of problems.
+
+2. **If you cannot make a lab shift, meeting, or study session, inform the lab manager!**
+
+    Most things in the lab are flexible, but you have to provide notice! This allows the lab manager to find someone to cover for you, or offset tasks as needed.
+
+3. **Stay up to date with documentation.**
+
+    This is another area where organization is of utmost importance. The exact documentation varies by task but for example:
+
+    * After running a session, update the participant info sheet.
+    * After coding a session, update the participant info sheet.
+    * After finishing a task, inform the person that assigned it to you that it's done.
+
+4. **Be proactive in your communication.**
+
+    The lab and people in it are here to support you, but the only way for that to happen is to speak up when there's a problem. This applies to everything from not understanding a concept or how to do a task, to addressing if your workload is unsustainable or you're having interpersonal issues with another lab member. In all cases, tell the lab manager! You're not bothering them.
+
+5. **Make sure to keep all study files (physical and digital) in the lab.**
+
+    We take organization and data confidentiality very seriously. Lab-related digital files should be stored in the Sharepoint, and any physical files such as response sheets should be returned to the lab manager for storage.

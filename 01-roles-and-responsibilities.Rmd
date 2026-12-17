@@ -1,0 +1,43 @@
+# (PART) For New Lab Members {-}
+
+# Roles and Responsibilities {#roles-and-responsibilities}
+
+Everyone in the lab has their own role, which comes with a set of responsibilities. The exact people may change, but generally, we have:
+
+* **Principal Investigator**
+  * The PI is the intellectual head of the lab.
+  * Their main responsibility is to supervise on all studies within the lab. This includes meeting with project leads on a regular basis to discuss progress or develop new ideas, working with the lab manager to maintain smooth operations, and occasionally meeting with RAs a few times a semester.
+  * *Authorship*: The PI is last author on all projects.
+* **Lab Manager**
+  * The lab manager is the administrative head of the lab. They are the go-to for questions.
+  * Their job is to coordinate all the projects in the lab, and make sure that they progress in a practical sense. This involves recruitment, training new lab members, participant payments, and parent/preschool communication.
+  * The lab manager may be a project lead or co-lead, dependent on their academic interests.
+* **Postdoctoral Associates (Postdocs)**
+  * Postdocs are people who have already earned their PhD, and are now in the lab to continue their research. They usually have planned projects they bring with them, but may also manage new projects in collaboration with other leads. This is a temporary position of up to 4 years, subject to re-appointment by the PI.
+  * Their main responsibilities are to regularly meet with the PI and any RAs they are mentoring, as well as assist the lab manager with administrative tasks (both general lab administration and project administration). Postdocs are expcted to be project leads on at least 2 studies. They are expected to present at least once at the weekly lab meeting.
+  * Postdocs are also expected to apply to external funding, such as grants.
+* **Postgraduate Associates (Post-grads)**
+  * Postgrads are people that have completed a Bachelor's or Master's degree, but are joining the lab for advanced training (usually before applying to PhD programs). Similar to a postdoc, being a postgrad is also a temporary position with a maximum of 2 years.
+  * Their main responsibilities are similar to that of a postdoc, but with additional lab manager and PI support. They are always project leads on at least 1 study, and may be a middle author
+  * *Note*: In the eyes of Yale, the lab manager is also a postgraduate associate, so the description above applies to research-oriented postgrads.
+* **Graduate Students**
+  * Graduate students are usually PhD students in the Linguistics or Psychology department that have joined the lab to do a specific project. They are almost always project leads, or in the case of a group project, co-leads. Graduate students stay with the lab for the duration of their study (which may include multiple experiments).
+  * Their responsibilities include regularly meeting with the PI and any RAs they are mentoring, working with the lab manager to make sure their project is progressing, and presenting at the weekly lab meeting.
+* **Undergraduate Research Assistants (RAs)**
+  * RAs are undergraduate students from Yale (or other universities) that join the lab on a temporary basis. They are expected to stay with the lab for at least one semester, but may stay for longer.
+  * Their main responsibilities include running study sessions (during the day as well as evenings/weekends), and coding data. They may also assist with stimuli creation or data analysis, depending on their interests and the needs of the current studies.
+  * RAs usually do not work on their own projects in the lab. Instead, they are assigned to and cross-trained on a subset of ongoing studies. Exceptional RAs who stay with the lab for at least a year may
+* **Collaborators**
+  * A collaborator is anyone who is not a lab member, but is contributing to a lab study. For example, if a Yale graduate student is project lead on a study, their advisor may join the project as a collaborator. Professors or postdocs from other universities may also be collaborators.
+  * Collaborators may attend project and/or lab meetings, but are not uusally involved in the nitty-gritty details such as data collection. Instead, their main contribution is at the intellectual level.
+
+## Additional Roles
+
+* **Project Lead**
+  * Being a project lead is unlike the roles listed above, because anyone can be a project lead! Leads are usually graduate students or post-docs/grads.
+  * Leads take responsibility on all aspects of their project, both high-level and low-level. They first meet with the PI (and likely, the lab manager) to decide on the design of their study, and then work with RAs to design the stimuli. They then train RAs on running sessions, and help the lab manager oversee data collection. They may also be asked to assist with recruitment for their particular study, or go to preschools for data collection in case of in-person studies.
+  * A project may have multiple co-leads, but generally, one person is the main coordinator and go-to for questions.
+* **Authorship:**
+  * Project leads are always authors on posters, talks, or papers of the study. The main project lead is the first author, co-leads and collaborators are middle authors, and the PI is the last author. Authorship and authorship order are decided on when the study is designed, and is solidified in the preregistration.
+
+For an updated list of people in the lab, look at the People page on our website.
